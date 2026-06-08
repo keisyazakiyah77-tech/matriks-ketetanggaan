@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GraphMatrix Edu | Matriks Ketetanggaan</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HERO ================= -->
+
+    <header class="hero">
+
+        <nav class="navbar">
+
+            <div class="logo">
+                <i class="fa-solid fa-diagram-project"></i>
+                GraphMatrix Edu
+            </div>
+
+            <ul>
+                <li><a href="#materi">Materi</a></li>
+                <li><a href="#petunjuk">Petunjuk</a></li>
+                <li><a href="#calculator">Kalkulator</a></li>
+            </ul>
+
+        </nav>
+
+        <div class="hero-content">
+
+            <div class="hero-left">
+
+                <span class="badge">
+                    Pembelajaran Matematika Diskrit Interaktif
+                </span>
+
+                <h1>
+                    Matriks Ketetanggaan
+                </h1>
+
+                <p>
+                    Pelajari konsep Matriks Ketetanggaan,
+                    pahami proses pembentukannya,
+                    dan gunakan kalkulator interaktif untuk
+                    menghasilkan matriks serta visualisasi graf secara otomatis.
+                </p>
+
+                <a href="#calculator" class="hero-btn">
+                    Mulai Belajar
+                </a>
+
+            </div>
+
+            <div class="hero-right">
+
+                <div class="hero-card">
+
+                    <i class="fa-solid fa-network-wired"></i>
+
+                    <h3>Visualisasi Graf</h3>
+
+                    <p>
+                        Sistem akan menggambar graf berdasarkan
+                        simpul dan hubungan yang kamu masukkan.
+                    </p>
+
+                </div>
+
+                <div class="hero-card">
+
+                    <i class="fa-solid fa-table"></i>
+
+                    <h3>Generate Matriks</h3>
+
+                    <p>
+                        Matriks ketetanggaan dibuat secara otomatis
+                        dan mudah dipahami.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- ================= MATERI ================= -->
+
+    <section id="materi" class="section">
+
+        <div class="section-title">
+            <h2>Materi Pembelajaran</h2>
+            <p>Memahami Matriks Ketetanggaan</p>
+        </div>
+
+        <div class="card">
+
+            <h3>Pengertian Matriks Ketetanggaan</h3>
+
+            <p>
+                Matriks Ketetanggaan (Adjacency Matrix) merupakan salah satu
+                cara merepresentasikan graf ke dalam bentuk matriks.
+            </p>
+
+            <p>
+                Jika dua simpul bertetangga maka nilai matriks bernilai 1,
+                sedangkan jika tidak bertetangga maka bernilai 0.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Fungsi Matriks Ketetanggaan</h3>
+
+            <ul>
+
+                <li>Merepresentasikan graf dalam bentuk matriks.</li>
+
+                <li>Memudahkan analisis hubungan antar simpul.</li>
+
+                <li>Digunakan dalam algoritma pencarian graf.</li>
+
+                <li>Menjadi dasar berbagai algoritma jaringan komputer dan AI.</li>
+
+            </ul>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Cara Membaca Matriks Ketetanggaan</h3>
+
+            <p>
+                Setiap baris dan kolom merepresentasikan simpul.
+            </p>
+
+            <p>
+                Nilai pada perpotongan baris dan kolom menunjukkan
+                apakah kedua simpul memiliki hubungan atau tidak.
+            </p>
+
+            <table class="example-table">
+
+                <tr>
+                    <th></th>
+                    <th>A</th>
+                    <th>B</th>
+                    <th>C</th>
+                </tr>
+
+                <tr>
+                    <th>A</th>
+                    <td>0</td>
+                    <td>1</td>
+                    <td>1</td>
+                </tr>
+
+                <tr>
+                    <th>B</th>
+                    <td>1</td>
+                    <td>0</td>
+                    <td>1</td>
+                </tr>
+
+                <tr>
+                    <th>C</th>
+                    <td>1</td>
+                    <td>1</td>
+                    <td>0</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Langkah Menyusun Matriks Ketetanggaan</h3>
+
+            <ol>
+
+                <li>Tentukan seluruh simpul dalam graf.</li>
+
+                <li>Susun simpul menjadi baris dan kolom matriks.</li>
+
+                <li>Periksa hubungan antar simpul.</li>
+
+                <li>Isi 1 jika terdapat hubungan.</li>
+
+                <li>Isi 0 jika tidak terdapat hubungan.</li>
+
+                <li>Peroleh Matriks Ketetanggaan lengkap.</li>
+
+            </ol>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Contoh Soal</h3>
+
+            <p>
+                Diketahui hubungan:
+            </p>
+
+            <pre>
+A-B
+A-C
+B-D
+C-D
+            </pre>
+
+            <p>
+                Simpul yang digunakan adalah:
+            </p>
+
+            <p>
+                A, B, C, dan D
+            </p>
+
+            <p>
+                Berdasarkan hubungan tersebut dapat dibentuk
+                Matriks Ketetanggaan yang menggambarkan seluruh
+                keterhubungan antar simpul.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= PETUNJUK ================= -->
+
+    <section id="petunjuk" class="section">
+
+        <div class="section-title">
+            <h2>Petunjuk Penggunaan</h2>
+        </div>
+
+        <div class="guide-container">
+
+            <div class="guide-card">
+                <span>1</span>
+                <p>Masukkan daftar simpul.</p>
+            </div>
+
+            <div class="guide-card">
+                <span>2</span>
+                <p>Masukkan hubungan antar simpul.</p>
+            </div>
+
+            <div class="guide-card">
+                <span>3</span>
+                <p>Klik tombol Generate Matriks.</p>
+            </div>
+
+            <div class="guide-card">
+                <span>4</span>
+                <p>Lihat hasil matriks.</p>
+            </div>
+            <div class="guide-card">
+                <span>5</span>
+                <p>Pelajari pembahasan otomatis.</p>
+            </div>
+
+            <div class="guide-card">
+                <span>6</span>
+                <p>Amati visualisasi graf.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CALCULATOR ================= -->
+
+    <section id="calculator" class="section">
+
+        <div class="section-title">
+            <h2>Kalkulator Matriks Ketetanggaan</h2>
+            <p>Masukkan data graf untuk menghasilkan matriks otomatis</p>
+        </div>
+
+        <div class="calculator-card">
+
+            <div class="input-group">
+
+    <label>
+        Daftar Simpul (Vertex)
+    </label>
+
+    <input
+        type="text"
+        id="vertexInput"
+        placeholder="Contoh: A,B,C,D atau 1,2,3,4">
+
+</div>
+
+<div class="input-group">
+
+    <label>
+        Jenis Graf
+    </label>
+
+    <select id="graphType">
+
+        <option value="undirected">
+            Graf Tak Berarah
+        </option>
+
+        <option value="directed">
+            Graf Berarah
+        </option>
+
+    </select>
+
+</div>
+
+<div class="input-group">
+
+    <label>
+        Hubungan Antar Simpul (Edge)
+    </label>
+
+    <textarea
+        id="edgeInput"
+        rows="8"
+        placeholder="A-B
+A-C
+B-D
+C-D"></textarea>
+
+</div>
+
+            </div>
+
+            <button id="generateBtn">
+                <i class="fa-solid fa-bolt"></i>
+                Generate Matriks
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= HASIL ================= -->
+
+    <section class="section">
+
+        <div id="summaryContainer"></div>
+
+        <div id="matrixContainer"></div>
+
+        <div id="explanationContainer"></div>
+
+    </section>
+
+    <!-- ================= GRAF ================= -->
+
+    <section class="section">
+
+        <div class="section-title">
+            <h2>Visualisasi Graf</h2>
+        </div>
+
+        <div class="graph-card">
+
+            <svg id="graphSvg"></svg>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FEEDBACK ================= -->
+
+    <section class="section">
+
+        <div id="feedbackCard" class="feedback-card hidden">
+
+            <div class="feedback-icon">
+                🏆
+            </div>
+
+            <h2>Selamat!</h2>
+
+            <p id="feedbackText"></p>
+
+            <div class="motivation">
+
+                <p>
+                    Terima kasih sudah belajar Matriks Ketetanggaan hari ini.
+                </p>
+
+                <p>
+                    Semangat belajar ya! Terus tingkatkan kemampuan logika
+                    dan pemrogramanmu.
+                </p>
+
+                <p>
+                    Setiap soal yang berhasil kamu pahami adalah langkah
+                    menuju pemahaman yang lebih besar.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <h3>GraphMatrix Edu</h3>
+
+        <p>
+            Interactive Learning Website
+            untuk Pembelajaran Matriks Ketetanggaan
+        </p>
+
+        <p>
+            By Keisya Zakiyah Luthfiyah
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
